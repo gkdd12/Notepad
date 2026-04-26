@@ -1,0 +1,58 @@
+/* Make the body a flex container */
+body {
+    display: flex;
+    margin: 0;
+    font-family: Arial, sans-serif;
+    height: 100vh; /* Full screen height */
+}
+
+/* Sidebar Navigation */
+nav {
+    width: 200px; /* Fixed width for the left side */
+    background-color: #f4f4f4;
+    border-right: 1px solid #ddd;
+    display: flex;
+    flex-direction: column; /* Stack links vertically */
+    padding: 20px 10px;
+}
+
+nav a {
+    text-decoration: none;
+    color: black;
+    padding: 10px;
+    margin-bottom: 5px;
+    border: 1px solid #ccc;
+    border-radius: 4px;
+}
+
+nav a:hover {
+    background-color: mediumspringgreen;
+}
+
+.frontContainer{
+	display: flex;
+	flex-direction: column;
+	margin: 10px;
+}
+
+#searchBar{
+	border-radius:30px;
+	padding:10px;
+	margin-left:10px;
+	margin-right:10px;
+}
+
+.searchContainer{
+	padding: 40px;
+}
+
+/* Main Content Area (Right Side) */
+.notesContainer, #creating {
+    flex: 1; /* Take up all remaining space */
+    padding: 40px;
+    background-color: white;
+}
+
+#updateButton{
+	display:none;
+}

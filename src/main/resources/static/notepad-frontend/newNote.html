@@ -1,0 +1,22 @@
+<!DOCTYPE html>
+<html>
+    <head>
+        <title>New Note</title>
+        <link rel="stylesheet" href="style.css">
+    </head>
+    <body>
+        <nav>
+            <a href="newNote.html">New Note</a><br>
+            <a href="front.html">Notes</a>
+        </nav>
+        <div id="creating">
+            <legend>Title:</legend>
+            <input type="text" id="title"><br>
+            <legend>Content:</legend><br>
+            <textarea id="content" placeholder="write somthing.." rows="30" cols="120"></textarea><br>
+            <button onclick="saveNote()" id="saveButton">Save</button>
+            <button id="updateButton">Update</button>
+        </div>
+        <script src="script.js"></script>
+    </body>
+</html>
